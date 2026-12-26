@@ -4,7 +4,7 @@ This page covers the Decky plugin. To run Pitwall without Decky, see [Standalone
 
 Pitwall is a [Decky Loader](https://decky.xyz) plugin. Decky adds a plugin menu to SteamOS's Quick Access Menu (the `...` button) and works in Gaming Mode on the Steam Machine, Steam Deck and other SteamOS or Linux PCs.
 
-> **Status: 0.1.0 preview.** Pitwall hasn't been tested on real hardware yet. Please [report what works and what doesn't](../../../issues/new/choose).
+> **Status: 0.1.1 preview.** Pitwall hasn't been tested on real hardware yet. Please [report what works and what doesn't](../../../issues/new/choose).
 
 ## 1. Install Decky Loader
 
@@ -12,7 +12,7 @@ Follow the instructions at [decky.xyz](https://decky.xyz). In short: switch to D
 
 ## 2. Install Pitwall
 
-1. Download `Pitwall-0.1.0.zip` from the [latest release](https://github.com/crspytopgn/pitwall/releases/latest). (Builds of the latest code, between releases, are under **Actions → build → Artifacts**, signed in to GitHub.)
+1. Download `Pitwall-0.1.1.zip` from the [latest release](https://github.com/crspytopgn/pitwall/releases/latest). (Builds of the latest code, between releases, are under **Actions → build → Artifacts**, signed in to GitHub.)
 2. In Gaming Mode press `...`, open Decky (the plug icon) and select the cog.
 3. Under **General**, switch on **Developer mode**.
 4. Open **Developer → Install Plugin from ZIP File** and pick the zip.

@@ -46,7 +46,7 @@ DEFAULTS = {
 }
 
 PROFILE_EXCLUDE = {"ffb_enabled"}
-VERSION = getattr(decky, "DECKY_PLUGIN_VERSION", "0.1.0")   # never let a profile silently switch FFB off
+VERSION = getattr(decky, "DECKY_PLUGIN_VERSION", "0.1.1")   # never let a profile silently switch FFB off
 
 
 def _load() -> dict:

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="../../actions/workflows/build.yml"><img src="../../actions/workflows/build.yml/badge.svg" alt="build"></a>
-  <img src="https://img.shields.io/badge/version-0.1.0%20preview-orange" alt="version 0.1.0 preview">
+  <img src="https://img.shields.io/badge/version-0.1.1%20preview-orange" alt="version 0.1.1 preview">
   <img src="https://img.shields.io/badge/SteamOS-Decky%20plugin-1a9fff" alt="Decky plugin">
   <img src="https://img.shields.io/badge/also-standalone-1a9fff" alt="Standalone app">
   <img src="https://img.shields.io/badge/licence-GPL--3.0-blue" alt="GPL-3.0">
@@ -12,7 +12,7 @@
 
 **Pitwall makes sim racing on Linux easy.** It's a [Decky Loader](https://decky.xyz) plugin for the Steam Machine, Steam Deck and other SteamOS PCs, and also runs on its own without Decky. It helps you set up your sims and wheel, then helps you drive faster: from the Quick Access Menu in Gaming Mode, or from a web app in Desktop Mode.
 
-> **0.1.0 preview.** Pitwall is feature-complete for its first release but **hasn't been tested on real hardware yet**. Reports are very welcome: [open an issue](../../issues/new/choose).
+> **0.1.1 preview.** Pitwall is feature-complete for its first release but **hasn't been tested on real hardware yet**. Reports are very welcome: [open an issue](../../issues/new/choose).
 
 ## What it does
 
@@ -87,13 +87,13 @@ Pitwall comes two ways. Pick one; both have every feature.
 **Decky plugin**
 
 1. Install [Decky Loader](https://decky.xyz).
-2. Download `Pitwall-0.1.0.zip` from the **[latest release](https://github.com/crspytopgn/pitwall/releases/latest)**.
+2. Download `Pitwall-0.1.1.zip` from the **[latest release](https://github.com/crspytopgn/pitwall/releases/latest)**.
 3. Decky → cog → **Developer mode** on → **Install Plugin from ZIP File**.
 4. Open Pitwall and press **Run auto setup**.
 
 **Standalone**
 
-1. Download `Pitwall-standalone-0.1.0.tar.gz` from the **[latest release](https://github.com/crspytopgn/pitwall/releases/latest)** and extract it.
+1. Download `Pitwall-standalone-0.1.1.tar.gz` from the **[latest release](https://github.com/crspytopgn/pitwall/releases/latest)** and extract it.
 2. In a terminal in the extracted folder: `./install.sh`
 3. Open **Pitwall** from your app menu (or http://127.0.0.1:8091) and run auto setup.
 

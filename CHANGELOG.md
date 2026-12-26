@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 (26 December 2026, preview)
 
 - MOZA: after the Steam Machine sleeps or the base resets, Pitwall notices the old connection is dead and reconnects, so wheel settings and rev lights keep working without a restart (the same problem Boxflat fixed in November)
 - Release packages declare their repository in package.json, so plugin directories such as DeckyHub can match installed copies (issue #1)

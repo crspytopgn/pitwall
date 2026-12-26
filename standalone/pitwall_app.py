@@ -32,7 +32,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 CONTROL_PORT = 8091
 LOCAL_HOSTS = {"127.0.0.1", "localhost", "[::1]"}
 log = logging.getLogger("pitwall")

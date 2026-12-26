@@ -18,8 +18,8 @@ Use one or the other, not both: they would control the same wheel. The installer
 
 ## Install
 
-1. Download `Pitwall-standalone-0.1.0.tar.gz` from the [latest release](https://github.com/crspytopgn/pitwall/releases/latest).
-2. Extract it, open a terminal in the extracted `pitwall-0.1.0` folder, and run:
+1. Download `Pitwall-standalone-0.1.1.tar.gz` from the [latest release](https://github.com/crspytopgn/pitwall/releases/latest).
+2. Extract it, open a terminal in the extracted `pitwall-0.1.1` folder, and run:
 
    ```
    ./install.sh
