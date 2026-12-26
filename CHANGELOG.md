@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- MOZA: after the Steam Machine sleeps or the base resets, Pitwall notices the old connection is dead and reconnects, so wheel settings and rev lights keep working without a restart (the same problem Boxflat fixed in November)
+- Release packages declare their repository in package.json, so plugin directories such as DeckyHub can match installed copies (issue #1)
+- Built against Decky's newer UI library (@decky/ui 5, @decky/api 1.2), which works with Decky Loader 3 and 4
+- Forza Horizon 6: telemetry marked good; Playground's documentation confirms the same Data Out format as Forza Horizon 4 and 5
+- Troubleshooting: what to do when Decky, and Pitwall's menu with it, disappears after a Steam update
+
 ## 0.1.0 (12 November 2026, preview)
 
 First public preview. Not yet tested on real hardware.

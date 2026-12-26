@@ -19,7 +19,7 @@ The Pitwall app shows the same entries plus **live** ratings from Valve (Steam D
 | [DiRT Rally 2.0](#dirt-rally-20) | Works | Proton | Full |
 | [Forza Horizon 5](#forza-horizon-5) | Works | Proton | Full |
 | [Forza Horizon 4](#forza-horizon-4) | Works | Proton | Full |
-| [Forza Horizon 6](#forza-horizon-6) | Works | Proton | Untested |
+| [Forza Horizon 6](#forza-horizon-6) | Works | Proton | Full |
 | [Forza Motorsport](#forza-motorsport) | Community fixes only | Proton | Full |
 | [Live for Speed](#live-for-speed) | Works | Proton | Basic |
 | [F1 23](#f1-23) | Works | Proton | Experimental |
@@ -297,6 +297,7 @@ Bridges: [Datalink](https://github.com/LukasLichten/Datalink)
 ### Known issues
 
 - Steam Deck Verified at launch (19 May 2026). ([source](https://forza.net/news/forza-horizon-6-steam-deck))
+- Data Out uses the same 324-byte format as Forza Horizon 4 and 5, so Pitwall reads it the same way. ([source](https://support.forza.net/hc/en-us/articles/51744149102611-Forza-Horizon-6-Data-Out-Documentation))
 
 ## Forza Motorsport
 

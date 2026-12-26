@@ -429,7 +429,7 @@
       "telemetry": {
         "adapter": "forza",
         "laps": "sim",
-        "quality": "untested"
+        "quality": "good"
       },
       "install": [
         "Install from Steam.",
@@ -439,6 +439,10 @@
         {
           "text": "Steam Deck Verified at launch (19 May 2026).",
           "source": "https://forza.net/news/forza-horizon-6-steam-deck"
+        },
+        {
+          "text": "Data Out uses the same 324-byte format as Forza Horizon 4 and 5, so Pitwall reads it the same way.",
+          "source": "https://support.forza.net/hc/en-us/articles/51744149102611-Forza-Horizon-6-Data-Out-Documentation"
         }
       ]
     },

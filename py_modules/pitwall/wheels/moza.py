@@ -263,9 +263,22 @@ class MozaBase:
         self._fd = None
         self._path = None
 
+    def _still_same_device(self) -> bool:
+        """After sleep or a USB reset the base comes back as a new device, often
+        under the same name, and the old connection is dead. Compare the open
+        connection with what the name points at now."""
+        try:
+            return os.fstat(self._fd).st_rdev == os.stat(self._path).st_rdev
+        except (OSError, TypeError):
+            return False
+
+    def _hung_up(self):
+        self.last_error = "The wheelbase reconnected (sleep or USB reset); reopening"
+        self.close()
+
     def _ensure_open(self) -> bool:
         if self._fd is not None:
-            if self._path and os.path.exists(self._path):
+            if self._path and os.path.exists(self._path) and self._still_same_device():
                 return True
             self.close()
         path = self._override or find_base()
@@ -322,7 +335,10 @@ class MozaBase:
                     break
                 chunk = os.read(fd, 512)
                 if not chunk:
-                    break
+                    # A tty that reads as empty while "ready" has hung up: the
+                    # base was reset. Reopen next time instead of reusing it.
+                    self._hung_up()
+                    return None
                 buf.extend(chunk)
                 for group, device, data in parse_frames(buf):
                     for key in expect:
@@ -381,7 +397,8 @@ class MozaBase:
             try:
                 while select.select([self._fd], [], [], 0)[0]:
                     if not os.read(self._fd, 4096):
-                        break
+                        self._hung_up()          # reset base: report failure so callers re-engage
+                        return False
                 for f in frames:
                     os.write(self._fd, f)
                 return True

@@ -46,6 +46,10 @@ Tap the dashboard once. Phones only allow a web page to keep the screen on after
 
 Restart the game after arming the benchmark and drive for at least a minute. Logs go to `~/.local/share/pitwall/mangohud`.
 
+## Pitwall's menu is gone after a Steam update
+
+Steam updates sometimes change Steam's interface underneath Decky Loader, and Decky (with every plugin, Pitwall included) disappears from the Quick Access menu. Pitwall itself is still installed. Update Decky Loader: in Desktop Mode, run the Decky installer from [decky.xyz](https://decky.xyz) again and choose the latest release, then go back to Gaming Mode. Decky Loader 4.0 (December 2026) is the version for Steam's newer interface.
+
 ## Something else: send diagnostics
 
 Pitwall → **Send diagnostics** → **Create diagnostics**. It collects your OS and kernel, wheel and force feedback status, telemetry sources, check results, settings (API key removed) and recent logs into a zip in your home folder. Then:
